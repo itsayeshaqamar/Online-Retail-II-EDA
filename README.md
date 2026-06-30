@@ -1,3 +1,5 @@
+<img width="212" height="212" alt="logo" src="https://github.com/user-attachments/assets/e9b2db24-18ac-4eaf-83ee-58253fec7f5c" />
+
 # Online Retail II - Exploratory Data Analysis (EDA)
 
 ## Project Overview
